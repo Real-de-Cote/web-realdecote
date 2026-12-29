@@ -154,8 +154,9 @@ const GOOGLE_VERIFY = 'y_ZOpPQlEW2f6VmW_bYescW1e1BkAjlLvFG4H5EnYSU';
    the Mercantile Registry details of Real de Cote AOVE, S.L. They must come
    from the client, never invented: while one is empty its line is left out
    ({{LEGAL_IDS}}) and the build warns. */
-const LEGAL_NIF = '';                     // e.g. 'B-12345678'
-const LEGAL_REGISTRY = '';                // e.g. 'Inscrita en el Registro Mercantil de Sevilla, tomo …, folio …, hoja SE-…'
+const LEGAL_NIF = 'B90380700';                     // e.g. 'B-12345678'
+const LEGAL_REGISTRY = 'Inscrita en el Registro Mercantil de Sevilla, tomo 6562, folio 126, sección 8, hoja SE-118055';   // BORME-A-2018-116-41
+//             // e.g. 'Inscrita en el Registro Mercantil de Sevilla, tomo …, folio …, hoja SE-…'
 
 /* Bottle imagery (SPEC-DP-2 §2–3). One entry per kind the pages ask for:
      file      base name in /assets/img/botellas/<id>/ (variants -480…-1600 join the srcset)
