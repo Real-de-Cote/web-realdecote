@@ -201,6 +201,8 @@
   function initialLang() {
     const saved = normLang(store.get(STORE_KEY));
     if (saved) return saved;
+    // search engines and link previews get the language of the URL and its canonical: Spanish
+    if (/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|whatsapp/i.test(navigator.userAgent)) return "es";
     const prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "es"];
     for (let i = 0; i < prefs.length; i++) {
       const c = normLang(String(prefs[i] || "").slice(0, 2));

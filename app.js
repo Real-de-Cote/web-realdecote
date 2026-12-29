@@ -19,6 +19,12 @@ app.use(function (req, res, next) {
   next();
 });
 
+// One address only: realdecote.es -> www.realdecote.es
+app.use(function (req, res, next) {
+  if (req.hostname === 'realdecote.es') return res.redirect(301, 'https://www.realdecote.es' + req.originalUrl);
+  next();
+});
+
 /* ---------------------------------------------------------------------
    404 — the real "page not found".
    Page-like requests (no extension, or .html) get 404.html with a 404

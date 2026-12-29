@@ -55,7 +55,7 @@ window.RDC_I18N = {
       "cortijo": { title: "La Finca · Montellano, Sevilla · Real de Cote",
                 desc: "Real de Cote es una marca de aceite de oliva virgen extra con sede en Montellano, en la campiña de Sevilla, bajo el castillo de Cote. Toda la gama, sin filtrar." },
       "profesionales": { title: "Profesionales y exportación · Real de Cote",
-                desc: "Distribución, hostelería, tiendas gourmet y marca blanca. Envío mundial EXW Sevilla, pedido mínimo de 1 palé por referencia. Solicite catálogo, tarifa 2026 y muestras." },
+                desc: "Distribución, hostelería, tiendas gourmet y marca blanca. Envío mundial EXW Sevilla, pedido mínimo de 1 palé por referencia. Solicite catálogo, tarifa vigente y muestras." },
       "privacidad": { title: "Privacidad y cookies · Real de Cote",
                 desc: "Política de privacidad y de cookies del sitio web de Real de Cote AOVE, S.L." },
       "aviso": { title: "Aviso legal · Real de Cote",
@@ -83,7 +83,7 @@ window.RDC_I18N = {
       "cortijo": { title: "La Finca · Montellano, Seville · Real de Cote",
                 desc: "Real de Cote is an extra virgin olive oil brand based in Montellano, in the Seville countryside, beneath the castle of Cote. The whole range, unfiltered." },
       "profesionales": { title: "Trade & export · Real de Cote",
-                desc: "Distribution, hospitality, fine-food retail and private label. Worldwide shipping EXW Seville, minimum order of 1 pallet per reference. Request our catalogue, 2026 price list and samples." },
+                desc: "Distribution, hospitality, fine-food retail and private label. Worldwide shipping EXW Seville, minimum order of 1 pallet per reference. Request our catalogue, current price list and samples." },
       "privacidad": { title: "Privacy & Cookies · Real de Cote",
                 desc: "Privacy and cookie policy of the Real de Cote AOVE, S.L. website." },
       "aviso": { title: "Legal notice · Real de Cote",
@@ -111,7 +111,7 @@ window.RDC_I18N = {
       "cortijo": { title: "La Finca · Montellano, Siviglia · Real de Cote",
                 desc: "Real de Cote è un marchio di olio extra vergine di oliva con sede a Montellano, nella campagna di Siviglia, ai piedi del castello di Cote. Tutta la gamma, non filtrata." },
       "profesionales": { title: "Professionisti ed export · Real de Cote",
-                desc: "Distribuzione, ristorazione, negozi gourmet e private label. Spedizioni in tutto il mondo EXW Siviglia, ordine minimo di 1 pallet per referenza. Richieda catalogo, listino 2026 e campioni." },
+                desc: "Distribuzione, ristorazione, negozi gourmet e private label. Spedizioni in tutto il mondo EXW Siviglia, ordine minimo di 1 pallet per referenza. Richieda catalogo, listino in vigore e campioni." },
       "privacidad": { title: "Privacy e cookie · Real de Cote",
                 desc: "Informativa sulla privacy e sui cookie del sito web di Real de Cote AOVE, S.L." },
       "aviso": { title: "Note legali · Real de Cote",
@@ -139,7 +139,7 @@ window.RDC_I18N = {
       "cortijo": { title: "La Finca · Montellano, Séville · Real de Cote",
                 desc: "Real de Cote est une marque d'huile d'olive vierge extra basée à Montellano, dans la campagne sévillane, au pied du château de Cote. Toute la gamme, non filtrée." },
       "profesionales": { title: "Professionnels et export · Real de Cote",
-                desc: "Distribution, restauration, épiceries fines et marque de distributeur. Expédition dans le monde entier EXW Séville, commande minimum d'une palette par référence. Demandez catalogue, tarifs 2026 et échantillons." },
+                desc: "Distribution, restauration, épiceries fines et marque de distributeur. Expédition dans le monde entier EXW Séville, commande minimum d'une palette par référence. Demandez catalogue, tarifs en vigueur et échantillons." },
       "privacidad": { title: "Confidentialité et cookies · Real de Cote",
                 desc: "Politique de confidentialité et de cookies du site web de Real de Cote AOVE, S.L." },
       "aviso": { title: "Mentions légales · Real de Cote",
@@ -167,7 +167,7 @@ window.RDC_I18N = {
       "cortijo": { title: "La Finca · Montellano, Sevilla · Real de Cote",
                 desc: "Real de Cote ist eine Marke für natives Olivenöl extra mit Sitz in Montellano, auf dem Land bei Sevilla, unterhalb der Burg von Cote. Das gesamte Sortiment, ungefiltert." },
       "profesionales": { title: "Geschäftskunden und Export · Real de Cote",
-                desc: "Großhandel, Gastronomie, Feinkost und Eigenmarken. Weltweiter Versand EXW Sevilla, Mindestbestellung 1 Palette pro Referenz. Fordern Sie Katalog, Preisliste 2026 und Muster an." },
+                desc: "Großhandel, Gastronomie, Feinkost und Eigenmarken. Weltweiter Versand EXW Sevilla, Mindestbestellung 1 Palette pro Referenz. Fordern Sie Katalog, aktuelle Preisliste und Muster an." },
       "privacidad": { title: "Datenschutz und Cookies · Real de Cote",
                 desc: "Datenschutz- und Cookie-Richtlinie der Website der Real de Cote AOVE, S.L." },
       "aviso": { title: "Impressum · Real de Cote",
@@ -195,7 +195,7 @@ window.RDC_I18N = {
       "cortijo": { title: "La Finca · Montellano, Sevilha · Real de Cote",
                 desc: "A Real de Cote é uma marca de azeite virgem extra sediada em Montellano, no campo de Sevilha, aos pés do castelo de Cote. Toda a gama, não filtrada." },
       "profesionales": { title: "Profissionais e exportação · Real de Cote",
-                desc: "Distribuição, restauração, lojas gourmet e marca própria. Envio para todo o mundo EXW Sevilha, encomenda mínima de 1 palete por referência. Peça catálogo, tabela de preços 2026 e amostras." },
+                desc: "Distribuição, restauração, lojas gourmet e marca própria. Envio para todo o mundo EXW Sevilha, encomenda mínima de 1 palete por referência. Peça catálogo, tabela de preços em vigor e amostras." },
       "privacidad": { title: "Privacidade e cookies · Real de Cote",
                 desc: "Política de privacidade e de cookies do site da Real de Cote AOVE, S.L." },
       "aviso": { title: "Aviso legal · Real de Cote",
@@ -310,7 +310,7 @@ window.RDC_I18N = {
 
       /* trade */
       "exp.eyebrow": "Trade & export", "exp.title": "From Spain to any market in the world",
-      "exp.intro": "Distribution, hospitality, fine-food retail and private label. We will send you our catalogue, 2026 price list and samples.",
+      "exp.intro": "Distribution, hospitality, fine-food retail and private label. We will send you our catalogue, current price list and samples.",
       "trade.terms": "Terms", "trade.direct": "Direct contact",
       "exp.c1t": "Shipping", "exp.c1p": "Worldwide, EXW Seville",
       "exp.c2t": "Minimum order", "exp.c2p": "1 pallet per reference",
@@ -450,7 +450,7 @@ window.RDC_I18N = {
 
       /* trade */
       "exp.eyebrow": "Professionisti ed export", "exp.title": "Dalla Spagna a qualsiasi mercato del mondo",
-      "exp.intro": "Distribuzione, ristorazione, negozi gourmet e private label. Le inviamo catalogo, listino 2026 e campioni.",
+      "exp.intro": "Distribuzione, ristorazione, negozi gourmet e private label. Le inviamo catalogo, listino in vigore e campioni.",
       "trade.terms": "Condizioni", "trade.direct": "Contatto diretto",
       "exp.c1t": "Spedizione", "exp.c1p": "In tutto il mondo, EXW Siviglia",
       "exp.c2t": "Ordine minimo", "exp.c2p": "1 pallet per referenza",
@@ -590,7 +590,7 @@ window.RDC_I18N = {
 
       /* trade */
       "exp.eyebrow": "Professionnels et export", "exp.title": "De l'Espagne vers tous les marchés du monde",
-      "exp.intro": "Distribution, restauration, épiceries fines et marque de distributeur. Nous vous envoyons catalogue, tarifs 2026 et échantillons.",
+      "exp.intro": "Distribution, restauration, épiceries fines et marque de distributeur. Nous vous envoyons catalogue, tarifs en vigueur et échantillons.",
       "trade.terms": "Conditions", "trade.direct": "Contact direct",
       "exp.c1t": "Expédition", "exp.c1p": "Dans le monde entier, EXW Séville",
       "exp.c2t": "Commande minimum", "exp.c2p": "1 palette par référence",
@@ -730,7 +730,7 @@ window.RDC_I18N = {
 
       /* trade */
       "exp.eyebrow": "Geschäftskunden und Export", "exp.title": "Aus Spanien in jeden Markt der Welt",
-      "exp.intro": "Großhandel, Gastronomie, Feinkost und Eigenmarken. Gern senden wir Ihnen Katalog, Preisliste 2026 und Muster.",
+      "exp.intro": "Großhandel, Gastronomie, Feinkost und Eigenmarken. Gern senden wir Ihnen Katalog, aktuelle Preisliste und Muster.",
       "trade.terms": "Konditionen", "trade.direct": "Direkter Kontakt",
       "exp.c1t": "Versand", "exp.c1p": "Weltweit, EXW Sevilla",
       "exp.c2t": "Mindestbestellung", "exp.c2p": "1 Palette pro Referenz",
@@ -870,7 +870,7 @@ window.RDC_I18N = {
 
       /* trade */
       "exp.eyebrow": "Profissionais e exportação", "exp.title": "De Espanha para qualquer mercado do mundo",
-      "exp.intro": "Distribuição, restauração, lojas gourmet e marca própria. Enviamos-lhe catálogo, tabela de preços 2026 e amostras.",
+      "exp.intro": "Distribuição, restauração, lojas gourmet e marca própria. Enviamos-lhe catálogo, tabela de preços em vigor e amostras.",
       "trade.terms": "Condições", "trade.direct": "Contacto direto",
       "exp.c1t": "Envio", "exp.c1p": "Para todo o mundo, EXW Sevilha",
       "exp.c2t": "Encomenda mínima", "exp.c2p": "1 palete por referência",
