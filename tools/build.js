@@ -113,7 +113,7 @@ const vm = require('vm');
 const ROOT = path.resolve(__dirname, '..');
 const SRC = path.join(ROOT, '_src');
 const ORIGIN = 'https://www.realdecote.es';
-const V = 'maison-14';                      // asset version (?v=) of CSS/JS and of the media below: bump on every pass that touches css/, js/ or the media (30-day / 7-day caches)
+const V = 'maison-15';                      // asset version (?v=) of CSS/JS and of the media below: bump on every pass that touches css/, js/ or the media (30-day / 7-day caches)
 /* Media whose files keep their names when they are re-made (the drone film and
    posters, the graded editorial photos) also carry ?v=V in every page: written
    by the build over the finished HTML (versionMedia), so a re-grade reaches
@@ -179,7 +179,7 @@ const BOTTLE_KINDS = {
 };
 const BOTTLE_VARIANTS = ['-480', '-800', '-1200', '-1600', ''];
 /* The still gallery after the first slide, in this order (only those that exist). */
-const GALLERY_KINDS = ['estampado', 'dorso', 'par', 'cuello', 'etiqueta', 'real-frente', 'real-lado'];
+const GALLERY_KINDS = ['estampado', 'dorso', 'par', 'cuello', 'etiqueta'];   // sin real-frente ni real-lado: retoque pobre (el dueño, 29-12)
 const GIRO_MIN_FRAMES = 12;              // fewer consecutive giro-NN.webp files → the still gallery (and a warning)
 const GIRO_MAX_FRAMES = 72;
 /* Hover film of a collection tile (SPEC-DP-3 §5.2): /assets/img/botellas/<id>/hover.mp4
@@ -1397,6 +1397,7 @@ function buildPage(src, extraVars) {
     HEAD_SCRIPT: src.blocks.script || '',
     JSONLD: ld.length ? ldScript(ld.length === 1 ? ld[0] : ld) : '',
     BODY_CLASS: esc(meta.bodyClass || ''),
+    INTRO: meta.page === 'home' ? render(partial('intro'), vars) : '',   // frases de entrada, solo en la portada
     CONTENT: content,
     SCRIPTS: scripts.map(function (s) { return '<script src="' + s + '?v=' + V + '" defer></script>'; }).join('\n')
   });
@@ -1441,7 +1442,7 @@ else {
     const frames = giroFrames(p.id);
     const pagePath = '/coleccion/' + p.slug;
     const title = p.name + ' · Aceite de oliva virgen extra · Real de Cote';
-    const description = 'Real de Cote ' + p.name + ': aceite de oliva virgen extra, ' + lcfirst(variety) + ', sin filtrar. En 500 ml y 250 ml. Ficha técnica con información nutricional, formatos y conservación.';
+    const description = 'Real de Cote ' + p.name + ': aceite de oliva virgen extra, ' + lcfirst(variety) + ', sin filtrar. En 500 ml y 250 ml. Ficha técnica, formatos y conservación.';
     const crumbs = [
       { key: 'nav.home', label: 'Inicio', href: '/' },
       { key: 'nav.collection', label: 'Colección', href: '/coleccion' },

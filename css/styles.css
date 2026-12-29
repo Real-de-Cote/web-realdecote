@@ -1538,6 +1538,9 @@ html[data-fondo="mixto"] .surface--light .form__input--select{
   margin:0;
   font-size:12px;line-height:1.5;font-weight:400;letter-spacing:.02em;text-transform:uppercase;color:var(--mute);
 }
+.site-footer__firma{margin:0;font-size:11px;line-height:1.5;letter-spacing:.02em;color:var(--mute);opacity:.75}
+.site-footer__firma a{color:inherit;text-decoration:none}
+.site-footer__firma a:hover{text-decoration:underline;text-underline-offset:3px}
 .site-footer__langs{display:flex;flex-wrap:wrap;gap:4px;margin:-8px 0 -8px -5px}
 @media (min-width:768px){
   .site-footer{padding:80px var(--gutter) 44px}
@@ -1550,7 +1553,7 @@ html[data-fondo="mixto"] .surface--light .form__input--select{
   }
   .site-footer__wordmark{height:20px}
   .site-footer__langs{gap:2px;margin:-12px -5px -12px 0}
-  .site-footer__copy{grid-column:1 / -1}
+  .site-footer__copy,.site-footer__firma{grid-column:1 / -1}
 }
 
 /* ---------------------------------------------------------------------
