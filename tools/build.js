@@ -1442,7 +1442,7 @@ else {
     const frames = giroFrames(p.id);
     const pagePath = '/coleccion/' + p.slug;
     const title = p.name + ' · Aceite de oliva virgen extra · Real de Cote';
-    const description = 'Real de Cote ' + p.name + ': aceite de oliva virgen extra, ' + lcfirst(variety) + ', sin filtrar. En 500 ml y 250 ml. Ficha técnica, formatos y conservación.';
+    const description = 'Real de Cote ' + p.name + ': aceite de oliva virgen extra, ' + lcfirst(variety) + ', sin filtrar. En 500 ml y 250 ml. Ficha técnica y conservación.';
     const crumbs = [
       { key: 'nav.home', label: 'Inicio', href: '/' },
       { key: 'nav.collection', label: 'Colección', href: '/coleccion' },
